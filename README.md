@@ -43,6 +43,7 @@ Awesome lists of interesting websites.
 - [Lorem Picsum](https://picsum.photos/) : Lorem Ipsum... but for photos
 - [Unsplah](https://unsplash.com/) : Beautiful Free Images & Pictures
 - [Canva](https://www.canva.com/) : Canva: Design, Photo & Video
+- [LobbyClip](https://www.lobbyclip.com/) : Free two-photo layout previews and PNG downloads without signup; separate AI duo-video generation is paid.
 
 ## Free Hosting
 - [Vercel](https://vercel.com/) : Develop. Preview. Ship. For the best frontend teams – Vercel
